@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- **Syntax highlighting** (shared `gad-textmate` grammar), for the latest Gad and
+  Gadx:
+  - the types of a signature: what a function returns (`func(…) <T?>`,
+    `<tb? Table, p Point>`), a header as a type (`Rows := <(…) <…>>`) and the
+    builtin types (`int`, `str`, `any`, …);
+  - `new(…)`, a value of the type of where it is;
+  - Gadx: a directive, a `~` line or a component call goes on to where its
+    brackets close, so the params of a signature over several lines are no
+    longer read as tags; `name := value` is a variable, not a tag.
+  - the inline checks (`= EXPR`, `<<<` … `>>>`), `end` in an index (`a[end]`)
+    and a keyword where only a name may be (`x.if`, `{if: 1}`).
+
 ## 0.1.1-rc.3
 
 - **Syntax highlighting**: `class`, `mixin` and `interface` are highlighted as
