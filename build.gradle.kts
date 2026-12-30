@@ -146,6 +146,9 @@ val generateBuildInfo by tasks.registering {
     val outFile = layout.buildDirectory.file("generated-resources/gad-build.properties")
     val pluginVersion = providers.gradleProperty("pluginVersion")
     outputs.file(outFile)
+    // what it writes (the commit, the time) is no input Gradle knows of: always
+    // made again, or the first build's stays in every plugin after it
+    outputs.upToDateWhen { false }
     doLast {
         fun git(vararg a: String): String = try {
             val p = ProcessBuilder(listOf("git") + a).redirectErrorStream(true).start()

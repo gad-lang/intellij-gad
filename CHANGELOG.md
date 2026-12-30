@@ -13,6 +13,8 @@
     longer read as tags; `name := value` is a variable, not a tag.
   - the inline checks (`= EXPR`, `<<<` … `>>>`), `end` in an index (`a[end]`)
     and a keyword where only a name may be (`x.if`, `{if: 1}`).
+- **About** page: the version, commit and build time shown are those of the
+  installed build (they stayed the ones of the first build of the checkout).
 
 ## 0.1.1-rc.3
 
